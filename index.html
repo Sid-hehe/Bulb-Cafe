@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb Cafe | Cozy Vibes & Rich Coffee</title>
+    <meta name="description" content="A cozy, bulb-lit café designed for long chats, solo work, and peaceful evenings. Located in Mansarovar, Jaipur.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- 1. Hero Section -->
+    <header class="hero-section" id="hero">
+        <!-- Background Bulbs -->
+        <div class="bulbs-container">
+            <div class="bulb-wrap b-1"><div class="hanging-bulb"></div></div>
+            <div class="bulb-wrap b-2"><div class="hanging-bulb"></div></div>
+            <div class="bulb-wrap b-3"><div class="hanging-bulb"></div></div>
+            <div class="bulb-wrap b-4"><div class="hanging-bulb"></div></div>
+            <div class="bulb-wrap b-5"><div class="hanging-bulb"></div></div>
+        </div>
+
+        <div class="hero-content fade-up-hero">
+            <div class="cafe-badge">
+                <i class="ph-fill ph-coffee"></i>
+                Est. 2024
+            </div>
+            <h1 class="hero-title">
+                Bulb Cafe <span class="title-icon animate-float">☕</span>
+            </h1>
+            <p class="hero-subtext">
+                Cozy vibes, rich coffee, and conversations that last longer than your cup.
+            </p>
+            <div class="hero-ctas">
+                <a href="#menu" class="btn btn-primary">
+                    View Menu <i class="ph-bold ph-arrow-right"></i>
+                </a>
+                <a href="#reserve" class="btn btn-secondary">
+                    Reserve a Table <i class="ph-bold ph-chair"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="ph-bold ph-arrow-down"></i>
+        </div>
+    </header>
+
+    <!-- 2. Quick Info Bar -->
+    <div class="quick-info-wrapper">
+        <div class="quick-info-bar">
+            <div class="info-item">
+                <div class="icon-box"><i class="ph-fill ph-star"></i></div>
+                <div class="info-text">
+                    <div class="info-heading">4.8 Rating</div>
+                    <div class="info-sub">544 reviews</div>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon-box"><i class="ph-fill ph-wallet"></i></div>
+                <div class="info-text">
+                    <div class="info-heading">₹200–400</div>
+                    <div class="info-sub">per person</div>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon-box"><i class="ph-fill ph-map-pin"></i></div>
+                <div class="info-text">
+                    <div class="info-heading">Mansarovar</div>
+                    <div class="info-sub">Jaipur</div>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="icon-box"><i class="ph-fill ph-clock"></i></div>
+                <div class="info-text">
+                    <div class="info-heading">Open Daily</div>
+                    <div class="info-sub">till 11 PM</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- 3. About / Vibe Section -->
+        <section id="about" class="section reveal-on-scroll">
+            <div class="container text-center">
+                <h2 class="section-title">The Vibe</h2>
+                <p class="about-text">
+                    “A cozy, bulb-lit café designed for <span>long chats</span>, <span>solo work</span>, and <span>peaceful evenings</span>. Enjoy rich coffee, soft music, and a warm atmosphere that feels like home.”
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. Features / Services -->
+        <section class="section bg-alt reveal-on-scroll">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card hover-lift">
+                        <div class="feature-icon"><i class="ph-duotone ph-fork-knife"></i></div>
+                        <h3 class="feature-title">Dine-in</h3>
+                        <p class="feature-desc">Experience our cozy ambiance.</p>
+                    </div>
+                    <div class="feature-card hover-lift">
+                        <div class="feature-icon"><i class="ph-duotone ph-car-profile"></i></div>
+                        <h3 class="feature-title">Drive-through</h3>
+                        <p class="feature-desc">Quick coffee on the go.</p>
+                    </div>
+                    <div class="feature-card hover-lift">
+                        <div class="feature-icon"><i class="ph-duotone ph-package"></i></div>
+                        <h3 class="feature-title">No-contact delivery</h3>
+                        <p class="feature-desc">Safe and fast to your door.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Popular Items Section -->
+        <section id="menu" class="section reveal-on-scroll">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Popular Favorites</h2>
+                    <p class="section-subtitle">Curated specially for your taste buds.</p>
+                </div>
+                
+                <div class="menu-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-card group">
+                        <div class="menu-img-wrap">
+                            <img src="assets/cold_brew.png" alt="Cold Brew" class="menu-img">
+                            <div class="badge-must-try">Must Try</div>
+                        </div>
+                        <div class="menu-content">
+                            <h3 class="menu-title">Cold Brew</h3>
+                            <p class="menu-desc">Smooth, 18-hour steeped perfection.</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹220</span>
+                                <button class="btn-add"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="menu-card group">
+                        <div class="menu-img-wrap">
+                            <img src="assets/classic_coffee.png" alt="Classic Coffee" class="menu-img">
+                        </div>
+                        <div class="menu-content">
+                            <h3 class="menu-title">Classic Coffee</h3>
+                            <p class="menu-desc">Rich espresso with steamed milk.</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹180</span>
+                                <button class="btn-add"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="menu-card group">
+                        <div class="menu-img-wrap">
+                            <img src="assets/creamy_pasta.png" alt="Creamy Pasta" class="menu-img">
+                        </div>
+                        <div class="menu-content">
+                            <h3 class="menu-title">Creamy Pasta</h3>
+                            <p class="menu-desc">Penne in rich house special sauce.</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹290</span>
+                                <button class="btn-add"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="menu-card group">
+                        <div class="menu-img-wrap">
+                            <img src="assets/vada_pav.png" alt="Vada Pav" class="menu-img">
+                        </div>
+                        <div class="menu-content">
+                            <h3 class="menu-title">Vada Pav</h3>
+                            <p class="menu-desc">Desi delight with a modern twist.</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹120</span>
+                                <button class="btn-add"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Reviews Section -->
+        <section class="section bg-alt overflow-hidden reveal-on-scroll">
+            <div class="container">
+                <div class="section-header review-header">
+                    <div>
+                        <h2 class="section-title">What People Say</h2>
+                        <p class="section-subtitle">Real words from our lovely guests.</p>
+                    </div>
+                    <div class="carousel-nav">
+                        <button id="prev-review" class="nav-btn"><i class="ph-bold ph-arrow-left"></i></button>
+                        <button id="next-review" class="nav-btn"><i class="ph-bold ph-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="carousel-container">
+                    <div class="carousel-track" id="review-track">
+                        <!-- Review 1 -->
+                        <div class="review-card">
+                            <div class="stars">
+                                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                            </div>
+                            <p class="review-text">
+                                “Cozy little bulb-lit café with a warm, relaxed vibe. Perfect for long chats or solo laptop time.”
+                            </p>
+                            <div class="reviewer">
+                                <div class="avatar">GG</div>
+                                <div>
+                                    <h4 class="reviewer-name">Georgian Himmat Gurjar</h4>
+                                    <span class="reviewer-title">Local Guide</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 2 -->
+                        <div class="review-card">
+                            <div class="stars">
+                                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                            </div>
+                            <p class="review-text">
+                                “Perfect place for birthdays and chill hangouts. Quiet, cozy, and great drinks.”
+                            </p>
+                            <div class="reviewer">
+                                <div class="avatar">AC</div>
+                                <div>
+                                    <h4 class="reviewer-name">Anisha Choudhary</h4>
+                                    <span class="reviewer-title">Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Review 3 -->
+                        <div class="review-card">
+                            <div class="stars">
+                                <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                            </div>
+                            <p class="review-text">
+                                “Looks simple from outside, but food and service are amazing.”
+                            </p>
+                            <div class="reviewer">
+                                <div class="avatar">RC</div>
+                                <div>
+                                    <h4 class="reviewer-name">Rohit Chandolia</h4>
+                                    <span class="reviewer-title">Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Location Section -->
+        <section class="section reveal-on-scroll">
+            <div class="container">
+                <div class="location-card">
+                    <div class="location-content">
+                        <div class="location-icon"><i class="ph-duotone ph-map-pin"></i></div>
+                        <h2 class="location-title">Find Us Here</h2>
+                        <p class="location-address">
+                            75/04, opp. Landscape Garden,<br>
+                            Mansarovar, Jaipur
+                        </p>
+                        <a href="https://maps.google.com" target="_blank" class="btn btn-primary">
+                            Get Directions <i class="ph-bold ph-arrow-up-right"></i>
+                        </a>
+                    </div>
+                    <div class="location-map">
+                        <div class="map-placeholder">
+                            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+                                        <path d="M 60 0 L 0 0 0 60" fill="none" class="stroke-lines" stroke-width="2"/>
+                                        <path d="M 120 0 L 0 120" fill="none" class="stroke-lines-bold" stroke-width="4"/>
+                                    </pattern>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#grid)" />
+                            </svg>
+                            <div class="map-pin animate-bounce-slow">
+                                <i class="ph-fill ph-map-pin"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. Final CTA & Footer Section -->
+    <footer class="footer" id="reserve">
+        <div class="footer-glow"></div>
+        <div class="container footer-content reveal-on-scroll">
+            <h2 class="footer-title">
+                Come for the coffee,<br>stay for the vibe <span class="sparkle">✨</span>
+            </h2>
+            <div class="footer-ctas">
+                <a href="#reserve" class="btn btn-glow">Reserve Table</a>
+                <a href="#order" class="btn btn-outline">Order Online</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-brand">Bulb Cafe</div>
+                <div class="footer-socials">
+                    <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                </div>
+                <p class="footer-copy">&copy; 2024 Bulb Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
